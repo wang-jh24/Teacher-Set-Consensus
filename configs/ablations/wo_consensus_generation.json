@@ -1,0 +1,7 @@
+{
+  "con": 0.0,
+  "generation_weighting": "uniform",
+  "teacher_weighting": "full",
+  "reliability_kd": true,
+  "admit": "soft"
+}

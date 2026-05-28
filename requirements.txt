@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy
+pillow
+kornia
+tqdm
+matplotlib
+scikit-learn
+einops
+termcolor

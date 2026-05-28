@@ -1,0 +1,6 @@
+{
+  "reliability_kd": false,
+  "teacher_weighting": "full",
+  "generation_weighting": "full",
+  "admit": "soft"
+}

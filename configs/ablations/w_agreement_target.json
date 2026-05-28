@@ -1,0 +1,6 @@
+{
+  "teacher_weighting": "agreement",
+  "generation_weighting": "full",
+  "reliability_kd": true,
+  "admit": "soft"
+}

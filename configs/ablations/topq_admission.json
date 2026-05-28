@@ -1,0 +1,7 @@
+{
+  "admit": "topq",
+  "keep_ratio": 0.75,
+  "teacher_weighting": "full",
+  "generation_weighting": "full",
+  "reliability_kd": true
+}

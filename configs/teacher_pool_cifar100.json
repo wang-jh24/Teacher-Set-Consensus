@@ -1,0 +1,29 @@
+{
+  "data_root": "./data",
+  "dataset": "cifar100",
+  "teacher_pool": {
+    "resnet34": "./checkpoints/pretrained/cifar100_resnet34.pth",
+    "resnet50": "./checkpoints/pretrained/cifar100_resnet50.pth",
+    "mobilenetv2": "./checkpoints/pretrained/cifar100_mobilenetv2.pth",
+    "wrn40_2": "./checkpoints/pretrained/cifar100_wrn40_2.pth",
+    "vgg13": "./checkpoints/pretrained/cifar100_vgg13.pth"
+  },
+  "student": "resnet18",
+  "epochs": 200,
+  "ep_steps": 400,
+  "kd_steps": 400,
+  "g_steps": 100,
+  "batch_size": 128,
+  "synthesis_batch_size": 128,
+  "lr": 0.1,
+  "lr_g": 0.001,
+  "lr_z": 0.001,
+  "T": 1.0,
+  "oh": 1.0,
+  "bn": 1.0,
+  "con": 1.0,
+  "admit": "soft",
+  "reliability_kd": true,
+  "teacher_weighting": "full",
+  "generation_weighting": "full"
+}

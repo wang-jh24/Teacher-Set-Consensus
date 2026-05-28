@@ -1,0 +1,6 @@
+{
+  "teacher_weighting": "entropy",
+  "generation_weighting": "full",
+  "reliability_kd": true,
+  "admit": "soft"
+}
